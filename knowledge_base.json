@@ -1,0 +1,800 @@
+{
+  "version": 1,
+  "description": "Curated offline knowledge base of core school concepts for the Exam Doubt Solver.",
+  "concepts": [
+    {
+      "id": "pythagoras-theorem",
+      "subject": "maths",
+      "title": "Pythagoras Theorem",
+      "keywords": ["pythagoras", "hypotenuse", "right triangle", "right-angled", "a2 b2 c2", "sides of triangle"],
+      "patterns": ["pythagoras theorem", "find the hypotenuse", "right angled triangle"],
+      "short_answer": "In a right-angled triangle, the square of the longest side (the hypotenuse) equals the sum of the squares of the other two sides: a² + b² = c².",
+      "steps": [
+        "Find the right angle in the triangle. The side opposite to it is the hypotenuse, the longest side. Call it c.",
+        "Call the other two sides a and b. It does not matter which is which.",
+        "Square each side: work out a², b² and c².",
+        "Write the rule: a² + b² = c².",
+        "If you know a and b, add their squares and take the square root to get c.",
+        "If you know c and one other side, subtract the known square from c² and take the square root.",
+        "Example: a = 3, b = 4. Then c² = 9 + 16 = 25, so c = 5."
+      ],
+      "memory_trick": "Three, four, five, keeps the triangle alive: 3-4-5 is the most famous right triangle, remember it and the formula sticks with it.",
+      "practice_question": "A right-angled triangle has sides 6 cm and 8 cm around the right angle. How long is the hypotenuse?",
+      "practice_answer": "c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10 cm.",
+      "key_terms": [
+        {"term": "hypotenuse", "hindi": "कर्ण", "telugu": "కర్ణం"},
+        {"term": "right angle", "hindi": "समकोण", "telugu": "లంబ కోణం"},
+        {"term": "square of a number", "hindi": "वर्ग", "telugu": "వర్గం"},
+        {"term": "square root", "hindi": "वर्गमूल", "telugu": "వర్గమూలం"}
+      ]
+    },
+    {
+      "id": "quadratic-equations",
+      "subject": "maths",
+      "title": "Quadratic Equations",
+      "keywords": ["quadratic", "x squared", "x2", "factorise equation", "roots of equation", "discriminant"],
+      "patterns": ["quadratic equation", "solve x squared", "find the roots"],
+      "short_answer": "A quadratic equation has x² in it, like ax² + bx + c = 0. You solve it by factorising, or with the formula x = (-b ± √(b² - 4ac)) / 2a.",
+      "steps": [
+        "Write the equation in the standard form ax² + bx + c = 0, with everything on one side.",
+        "Note the values of a (with x²), b (with x) and c (the plain number).",
+        "Try factorising first: find two numbers that multiply to give a × c and add to give b.",
+        "Split the middle term with those two numbers and factorise in pairs.",
+        "Set each bracket equal to zero and solve for x. You usually get two answers, called roots.",
+        "If factorising is hard, use the formula x = (-b ± √(b² - 4ac)) / 2a.",
+        "Example: x² - 5x + 6 = 0 factorises to (x - 2)(x - 3) = 0, so x = 2 or x = 3."
+      ],
+      "memory_trick": "Minus b, plus or minus, the square root sign, b squared minus four a c, all over two a: sing the formula to any tune and you will never forget it in the exam hall.",
+      "practice_question": "Solve x² + 7x + 12 = 0.",
+      "practice_answer": "Two numbers that multiply to 12 and add to 7 are 3 and 4. (x + 3)(x + 4) = 0, so x = -3 or x = -4.",
+      "key_terms": [
+        {"term": "equation", "hindi": "समीकरण", "telugu": "సమీకరణం"},
+        {"term": "root of an equation", "hindi": "मूल", "telugu": "మూలం"},
+        {"term": "factorisation", "hindi": "गुणनखंड", "telugu": "కారణాంక విభజన"},
+        {"term": "coefficient", "hindi": "गुणांक", "telugu": "గుణకం"}
+      ]
+    },
+    {
+      "id": "fractions",
+      "subject": "maths",
+      "title": "Fractions",
+      "keywords": ["fraction", "numerator", "denominator", "add fractions", "divide fractions", "multiply fractions", "simplify fraction"],
+      "patterns": ["how to add fractions", "how to divide fractions", "fraction"],
+      "short_answer": "A fraction is a part of a whole, written as numerator over denominator. To add or subtract, first make the denominators the same. To multiply, multiply straight across. To divide, flip the second fraction and multiply.",
+      "steps": [
+        "The top number is the numerator (how many parts you have). The bottom is the denominator (how many equal parts the whole is cut into).",
+        "Adding or subtracting: the denominators must match. If they do not, convert both fractions to a common denominator first.",
+        "Once denominators match, add or subtract only the numerators. The denominator stays the same.",
+        "Multiplying: multiply numerator by numerator and denominator by denominator. No common denominator needed.",
+        "Dividing: keep the first fraction, flip the second one upside down, then multiply.",
+        "Always simplify the final answer by dividing top and bottom by their common factors.",
+        "Example: 1/2 + 1/3. Common denominator 6 gives 3/6 + 2/6 = 5/6."
+      ],
+      "memory_trick": "For division, KFC: Keep the first, Flip the second, Change to multiply.",
+      "practice_question": "Work out 3/4 ÷ 2/5.",
+      "practice_answer": "Keep 3/4, flip 2/5 to 5/2, multiply: 3/4 × 5/2 = 15/8 = 1⅞.",
+      "key_terms": [
+        {"term": "fraction", "hindi": "भिन्न", "telugu": "భిన్నం"},
+        {"term": "numerator", "hindi": "अंश", "telugu": "లవం"},
+        {"term": "denominator", "hindi": "हर", "telugu": "హారం"},
+        {"term": "whole", "hindi": "पूर्ण", "telugu": "పూర్ణం"}
+      ]
+    },
+    {
+      "id": "percentages",
+      "subject": "maths",
+      "title": "Percentages",
+      "keywords": ["percentage", "percent", "per cent", "discount", "percentage increase", "percentage of"],
+      "patterns": ["how to find percentage", "percentage of a number", "calculate discount"],
+      "short_answer": "Percent means out of 100. To find a percentage of a number, turn the percent into a fraction over 100 and multiply: 20% of 50 = 20/100 × 50 = 10.",
+      "steps": [
+        "Percent literally means per hundred. 35% is 35 out of 100, or 0.35 as a decimal.",
+        "To find x% of a quantity, multiply the quantity by x/100.",
+        "Quick method: find 10% first by dividing by 10, then build up. 10% of 240 is 24, so 30% is 72.",
+        "For a discount, work out the discount amount, then subtract it from the original price.",
+        "For percentage increase or decrease: change ÷ original × 100.",
+        "To express one number as a percentage of another: part ÷ whole × 100.",
+        "Example: a shirt costs 800 and is 25% off. Discount = 25/100 × 800 = 200, so you pay 600."
+      ],
+      "memory_trick": "Percent is just a fraction wearing a costume: put it over 100 and it behaves like any other fraction.",
+      "practice_question": "What is 15% of 300?",
+      "practice_answer": "15/100 × 300 = 45.",
+      "key_terms": [
+        {"term": "percentage", "hindi": "प्रतिशत", "telugu": "శాతం"},
+        {"term": "discount", "hindi": "छूट", "telugu": "రాయితీ"},
+        {"term": "decimal", "hindi": "दशमलव", "telugu": "దశాంశం"},
+        {"term": "ratio", "hindi": "अनुपात", "telugu": "నిష్పత్తి"}
+      ]
+    },
+    {
+      "id": "trigonometry-basics",
+      "subject": "maths",
+      "title": "Trigonometry Basics",
+      "keywords": ["trigonometry", "sin", "cos", "tan", "sine", "cosine", "tangent", "opposite adjacent"],
+      "patterns": ["trigonometry ratios", "sin cos tan", "trigonometric ratios"],
+      "short_answer": "Trigonometry connects angles and sides in a right-angled triangle. The three main ratios are sin = opposite/hypotenuse, cos = adjacent/hypotenuse, and tan = opposite/adjacent.",
+      "steps": [
+        "Pick the angle you are working with. Name the sides from that angle's point of view.",
+        "The hypotenuse is always opposite the right angle and never changes.",
+        "The side directly across from your angle is the opposite. The side touching your angle (not the hypotenuse) is the adjacent.",
+        "Write the three ratios: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.",
+        "Choose the ratio that uses the side you know and the side you want.",
+        "Substitute the values and solve like a normal fraction equation.",
+        "Famous values worth memorising: sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1."
+      ],
+      "memory_trick": "SOH CAH TOA: Sin is Opposite over Hypotenuse, Cos is Adjacent over Hypotenuse, Tan is Opposite over Adjacent. Say it like a word: soh-cah-toa.",
+      "practice_question": "In a right triangle, the angle is 30°, the hypotenuse is 10 cm. Find the opposite side using sin.",
+      "practice_answer": "sin 30° = opposite/10. sin 30° = 1/2, so opposite = 10 × 1/2 = 5 cm.",
+      "key_terms": [
+        {"term": "angle", "hindi": "कोण", "telugu": "కోణం"},
+        {"term": "trigonometry", "hindi": "त्रिकोणमिति", "telugu": "త్రికోణమితి"},
+        {"term": "opposite side", "hindi": "सम्मुख भुजा", "telugu": "ఎదుటి భుజం"},
+        {"term": "adjacent side", "hindi": "आसन्न भुजा", "telugu": "ఆనుకున్న భుజం"}
+      ]
+    },
+    {
+      "id": "probability",
+      "subject": "maths",
+      "title": "Probability",
+      "keywords": ["probability", "chance", "dice", "coin toss", "random", "likely", "outcome"],
+      "patterns": ["probability of", "chance of getting", "tossing a coin"],
+      "short_answer": "Probability measures how likely something is. Probability = number of favourable outcomes ÷ total number of possible outcomes. It always lies between 0 (impossible) and 1 (certain).",
+      "steps": [
+        "List all the possible outcomes of the event. For a dice these are 1, 2, 3, 4, 5, 6, so 6 in total.",
+        "Count the outcomes you want, the favourable ones. For an even number on a dice: 2, 4, 6, so 3.",
+        "Divide: favourable ÷ total. Here 3/6 = 1/2.",
+        "Simplify the fraction, or convert it to a decimal or percentage if asked.",
+        "For two independent events (like two coin tosses), multiply the separate probabilities.",
+        "Remember every outcome must be equally likely for this simple method to work."
+      ],
+      "memory_trick": "What you want, over what there is: favourable on top, total at the bottom.",
+      "practice_question": "A bag has 4 red and 6 blue balls. What is the probability of picking a red ball?",
+      "practice_answer": "Favourable = 4, total = 10. Probability = 4/10 = 2/5.",
+      "key_terms": [
+        {"term": "probability", "hindi": "प्रायिकता", "telugu": "సంభావ్యత"},
+        {"term": "outcome", "hindi": "परिणाम", "telugu": "ఫలితం"},
+        {"term": "event", "hindi": "घटना", "telugu": "సంఘటన"},
+        {"term": "random", "hindi": "यादृच्छिक", "telugu": "యాదృచ్ఛికం"}
+      ]
+    },
+    {
+      "id": "simple-interest",
+      "subject": "maths",
+      "title": "Simple Interest",
+      "keywords": ["simple interest", "principal", "rate of interest", "borrow money", "loan interest", "interest formula"],
+      "patterns": ["simple interest", "interest on a loan", "how to calculate interest"],
+      "short_answer": "Simple interest is the charge for borrowing money, worked out only on the original amount: SI = (P × R × T) / 100, where P is the principal, R the yearly rate in percent, and T the time in years.",
+      "steps": [
+        "Identify P: the money borrowed or deposited at the start.",
+        "Identify R: the rate of interest per year, given as a percent.",
+        "Identify T: the time in years. Convert months to years if needed (6 months = 0.5 years).",
+        "Substitute into SI = (P × R × T) / 100.",
+        "The total amount to repay is A = P + SI.",
+        "Example: P = 1000, R = 5%, T = 2 years. SI = (1000 × 5 × 2)/100 = 100. Amount = 1100."
+      ],
+      "memory_trick": "PRT over 100: Principal, Rate, Time, all multiplied, then divided by a hundred.",
+      "practice_question": "Find the simple interest on ₹5,000 at 6% per year for 3 years.",
+      "practice_answer": "SI = (5000 × 6 × 3)/100 = ₹900.",
+      "key_terms": [
+        {"term": "principal", "hindi": "मूलधन", "telugu": "అసలు"},
+        {"term": "interest", "hindi": "ब्याज", "telugu": "వడ్డీ"},
+        {"term": "rate", "hindi": "दर", "telugu": "రేటు"},
+        {"term": "amount", "hindi": "मिश्रधन", "telugu": "మొత్తం"}
+      ]
+    },
+    {
+      "id": "algebraic-identities",
+      "subject": "maths",
+      "title": "Algebraic Identities",
+      "keywords": ["identity", "identities", "a plus b whole square", "a minus b square", "a2 minus b2", "expand bracket"],
+      "patterns": ["algebraic identities", "a+b whole square", "expand (a+b)"],
+      "short_answer": "Algebraic identities are ready-made expansion formulas that are always true, like (a + b)² = a² + 2ab + b² and a² - b² = (a + b)(a - b). They save you from multiplying brackets out slowly.",
+      "steps": [
+        "The four identities to know: (a + b)² = a² + 2ab + b².",
+        "(a - b)² = a² - 2ab + b². Only the middle term changes sign.",
+        "(a + b)(a - b) = a² - b². The middle terms cancel out.",
+        "(x + a)(x + b) = x² + (a + b)x + ab.",
+        "To use one, match the shape of your expression to an identity, then substitute.",
+        "Example: 102² = (100 + 2)² = 10000 + 400 + 4 = 10404, done without long multiplication.",
+        "Example: 51 × 49 = (50 + 1)(50 - 1) = 2500 - 1 = 2499."
+      ],
+      "memory_trick": "Square the first, square the last, and twice the middle in between: that one line rebuilds both whole-square identities.",
+      "practice_question": "Use an identity to calculate 98².",
+      "practice_answer": "98² = (100 - 2)² = 10000 - 400 + 4 = 9604.",
+      "key_terms": [
+        {"term": "identity", "hindi": "सर्वसमिका", "telugu": "సర్వసమీకరణం"},
+        {"term": "variable", "hindi": "चर", "telugu": "చరరాశి"},
+        {"term": "expression", "hindi": "व्यंजक", "telugu": "సమాసం"},
+        {"term": "expand", "hindi": "विस्तार करना", "telugu": "విస్తరించు"}
+      ]
+    },
+    {
+      "id": "newtons-laws",
+      "subject": "physics",
+      "title": "Newton's Laws of Motion",
+      "keywords": ["newton", "laws of motion", "inertia", "force mass acceleration", "action reaction", "f = ma"],
+      "patterns": ["newton's laws", "newtons laws", "three laws of motion"],
+      "short_answer": "Newton's three laws: (1) a body stays at rest or keeps moving steadily unless a force acts on it; (2) force = mass × acceleration; (3) every action has an equal and opposite reaction.",
+      "steps": [
+        "First law (inertia): objects resist changes to their motion. A book on a table stays there until pushed. This is why you lurch forward when a bus brakes suddenly.",
+        "Second law: the bigger the force, the bigger the acceleration, and heavier objects accelerate less. It is written F = m × a.",
+        "Use F = m × a for calculations: force in newtons, mass in kg, acceleration in m/s².",
+        "Third law: forces come in pairs. When a rocket pushes gas down, the gas pushes the rocket up.",
+        "The action and reaction act on different bodies, so they never cancel each other out.",
+        "Example: a 2 kg object with a 10 N force accelerates at a = F/m = 10/2 = 5 m/s²."
+      ],
+      "memory_trick": "Lazy, Heavy, Pushback: the first law is lazy (nothing changes by itself), the second is about heavy things needing force, the third always pushes back.",
+      "practice_question": "A force of 20 N acts on a mass of 4 kg. What is its acceleration?",
+      "practice_answer": "a = F/m = 20/4 = 5 m/s².",
+      "key_terms": [
+        {"term": "force", "hindi": "बल", "telugu": "బలం"},
+        {"term": "inertia", "hindi": "जड़त्व", "telugu": "జడత్వం"},
+        {"term": "acceleration", "hindi": "त्वरण", "telugu": "త్వరణం"},
+        {"term": "mass", "hindi": "द्रव्यमान", "telugu": "ద్రవ్యరాశి"}
+      ]
+    },
+    {
+      "id": "gravity",
+      "subject": "physics",
+      "title": "Gravity",
+      "keywords": ["gravity", "gravitation", "why things fall", "weight", "earth pulls", "falling objects"],
+      "patterns": ["what is gravity", "why do things fall", "why does the moon"],
+      "short_answer": "Gravity is a pulling force between any two masses. Earth's gravity pulls everything towards its centre, which is why things fall down and why we have weight.",
+      "steps": [
+        "Every object with mass attracts every other object. Bigger mass means a stronger pull.",
+        "Earth is enormous, so its pull dominates: everything near it falls towards the ground.",
+        "On Earth, gravity accelerates falling objects at about 9.8 m/s², written as g.",
+        "Weight is this pull measured as a force: W = m × g. A 10 kg mass weighs about 98 newtons on Earth.",
+        "Mass never changes with place, but weight does: on the Moon g is about one sixth of Earth's, so you would weigh one sixth as much, while your mass stays the same.",
+        "Gravity also keeps the Moon circling Earth and the planets circling the Sun."
+      ],
+      "memory_trick": "Mass is what you are, weight is where you are: mass travels with you, weight changes with the planet.",
+      "practice_question": "What is the weight of a 5 kg object on Earth? (g = 9.8 m/s²)",
+      "practice_answer": "W = m × g = 5 × 9.8 = 49 newtons.",
+      "key_terms": [
+        {"term": "gravity", "hindi": "गुरुत्वाकर्षण", "telugu": "గురుత్వాకర్షణ"},
+        {"term": "weight", "hindi": "भार", "telugu": "బరువు"},
+        {"term": "orbit", "hindi": "कक्षा", "telugu": "కక్ష్య"},
+        {"term": "attraction", "hindi": "आकर्षण", "telugu": "ఆకర్షణ"}
+      ]
+    },
+    {
+      "id": "electricity-basics",
+      "subject": "physics",
+      "title": "Electricity Basics (Ohm's Law)",
+      "keywords": ["electricity", "ohm", "voltage", "current", "resistance", "circuit", "volt ampere"],
+      "patterns": ["ohm's law", "ohms law", "voltage current resistance", "electric circuit"],
+      "short_answer": "Electric current is the flow of charge through a circuit. Ohm's law links the three key quantities: V = I × R, voltage = current × resistance.",
+      "steps": [
+        "Current (I) is the flow of electric charge, measured in amperes (A). Think of it as how much charge passes per second.",
+        "Voltage (V) is the push that drives the current, measured in volts (V), supplied by a battery or mains.",
+        "Resistance (R) is anything that opposes the flow, measured in ohms (Ω). Longer, thinner wires have more resistance.",
+        "Ohm's law: V = I × R. If you know any two, you can find the third.",
+        "Rearrange as needed: I = V/R and R = V/I.",
+        "Example: a 12 V battery across a 4 Ω resistor gives I = 12/4 = 3 A.",
+        "In a series circuit the current is the same everywhere; in parallel, the voltage is the same across each branch."
+      ],
+      "memory_trick": "The VIR triangle: cover the one you want. Cover V and you see I × R; cover I and you see V over R; cover R and you see V over I.",
+      "practice_question": "A circuit has a voltage of 9 V and a resistance of 3 Ω. What is the current?",
+      "practice_answer": "I = V/R = 9/3 = 3 A.",
+      "key_terms": [
+        {"term": "electric current", "hindi": "विद्युत धारा", "telugu": "విద్యుత్ ప్రవాహం"},
+        {"term": "voltage", "hindi": "वोल्टता", "telugu": "వోల్టేజీ"},
+        {"term": "resistance", "hindi": "प्रतिरोध", "telugu": "నిరోధం"},
+        {"term": "circuit", "hindi": "परिपथ", "telugu": "వలయం"}
+      ]
+    },
+    {
+      "id": "why-sky-blue",
+      "subject": "physics",
+      "title": "Why the Sky Is Blue",
+      "keywords": ["sky blue", "rayleigh scattering", "scattering of light", "sunlight atmosphere", "blue sky"],
+      "patterns": ["why is the sky blue", "why sky is blue", "why does the sky look blue"],
+      "short_answer": "Sunlight is a mix of colours. Air molecules scatter the blue part of sunlight in all directions far more than other colours, so blue light reaches your eyes from every part of the sky and the sky looks blue.",
+      "steps": [
+        "Sunlight looks white, but it is really a mixture of all the colours of the rainbow.",
+        "As sunlight enters the atmosphere, it bumps into tiny gas molecules in the air.",
+        "These molecules scatter (spread out) short wavelengths much more strongly than long ones. This is called Rayleigh scattering.",
+        "Blue and violet have the shortest wavelengths, so they get scattered the most, in every direction.",
+        "Your eyes are more sensitive to blue than violet, and some violet is absorbed higher up, so the sky appears blue.",
+        "At sunset, sunlight travels through much more air; the blue is scattered away before reaching you, leaving the reds and oranges we see."
+      ],
+      "memory_trick": "Blue bounces best: of all the colours in sunlight, blue is the one air molecules bounce around the most.",
+      "practice_question": "Why does the sky appear black to astronauts on the Moon?",
+      "practice_answer": "The Moon has almost no atmosphere, so there are no air molecules to scatter sunlight. With no scattered blue light, the sky stays black even in daytime.",
+      "key_terms": [
+        {"term": "scattering", "hindi": "प्रकीर्णन", "telugu": "వికీర్ణం"},
+        {"term": "atmosphere", "hindi": "वायुमंडल", "telugu": "వాతావరణం"},
+        {"term": "wavelength", "hindi": "तरंगदैर्ध्य", "telugu": "తరంగదైర్ఘ్యం"},
+        {"term": "sunlight", "hindi": "सूर्य का प्रकाश", "telugu": "సూర్యకాంతి"}
+      ]
+    },
+    {
+      "id": "speed-velocity-acceleration",
+      "subject": "physics",
+      "title": "Speed, Velocity and Acceleration",
+      "keywords": ["speed", "velocity", "acceleration difference", "distance time", "motion formulas", "uniform motion"],
+      "patterns": ["difference between speed and velocity", "what is acceleration", "speed velocity acceleration"],
+      "short_answer": "Speed is how fast something moves (distance ÷ time). Velocity is speed in a stated direction. Acceleration is how quickly the velocity changes.",
+      "steps": [
+        "Speed = distance ÷ time, measured in m/s or km/h. It has size only.",
+        "Velocity is speed plus direction: 20 m/s north is a velocity, just 20 m/s is a speed.",
+        "Acceleration = change in velocity ÷ time taken, measured in m/s².",
+        "If a car goes from 0 to 20 m/s in 5 seconds, its acceleration is 20/5 = 4 m/s².",
+        "Slowing down is also acceleration, just in the opposite direction, often called deceleration or retardation.",
+        "On a distance-time graph, the slope gives speed. On a velocity-time graph, the slope gives acceleration."
+      ],
+      "memory_trick": "Speed asks how fast, velocity asks how fast and which way, acceleration asks how fast the fast is changing.",
+      "practice_question": "A train travels 180 km in 3 hours. What is its average speed?",
+      "practice_answer": "Speed = 180 ÷ 3 = 60 km/h.",
+      "key_terms": [
+        {"term": "speed", "hindi": "चाल", "telugu": "వడి"},
+        {"term": "velocity", "hindi": "वेग", "telugu": "వేగం"},
+        {"term": "distance", "hindi": "दूरी", "telugu": "దూరం"},
+        {"term": "motion", "hindi": "गति", "telugu": "చలనం"}
+      ]
+    },
+    {
+      "id": "work-and-energy",
+      "subject": "physics",
+      "title": "Work and Energy",
+      "keywords": ["work energy", "kinetic energy", "potential energy", "joule", "work done formula", "power"],
+      "patterns": ["work and energy", "kinetic energy formula", "potential energy"],
+      "short_answer": "Work is done when a force moves something: W = force × distance. Energy is the ability to do work. Moving objects have kinetic energy (½mv²) and raised objects have potential energy (mgh).",
+      "steps": [
+        "In physics, work needs two things: a force, and movement in the direction of the force. Pushing a wall that does not move is zero work, however tired you get.",
+        "Work done W = F × s, force times distance moved, measured in joules (J).",
+        "Kinetic energy is the energy of motion: KE = ½ × m × v². Double the speed and KE becomes four times bigger.",
+        "Potential energy is stored energy due to height: PE = m × g × h.",
+        "Energy is never created or destroyed, only converted: a falling ball trades PE for KE, and their total stays the same (ignoring friction).",
+        "Power is how fast work is done: P = W ÷ t, measured in watts."
+      ],
+      "memory_trick": "Height stores it, speed spends it: potential energy sits in height, kinetic energy shows up as speed.",
+      "practice_question": "A 2 kg ball is lifted 5 m above the ground. How much potential energy does it gain? (g = 10 m/s²)",
+      "practice_answer": "PE = m × g × h = 2 × 10 × 5 = 100 J.",
+      "key_terms": [
+        {"term": "energy", "hindi": "ऊर्जा", "telugu": "శక్తి"},
+        {"term": "work", "hindi": "कार्य", "telugu": "పని"},
+        {"term": "power", "hindi": "शक्ति", "telugu": "సామర్థ్యం"},
+        {"term": "kinetic energy", "hindi": "गतिज ऊर्जा", "telugu": "గతిజ శక్తి"}
+      ]
+    },
+    {
+      "id": "light-reflection",
+      "subject": "physics",
+      "title": "Reflection of Light",
+      "keywords": ["reflection", "mirror", "angle of incidence", "laws of reflection", "plane mirror image"],
+      "patterns": ["laws of reflection", "reflection of light", "mirror image"],
+      "short_answer": "Reflection is light bouncing off a surface. The angle at which light arrives (angle of incidence) always equals the angle at which it leaves (angle of reflection), both measured from the normal.",
+      "steps": [
+        "Draw the normal: an imaginary line at 90 degrees to the surface at the point where the ray hits.",
+        "First law: the angle of incidence equals the angle of reflection, both measured from the normal, not from the surface.",
+        "Second law: the incident ray, the reflected ray and the normal all lie in the same plane.",
+        "A plane mirror forms an image that is virtual (cannot be caught on a screen), upright, the same size, and as far behind the mirror as the object is in front.",
+        "Mirror images are laterally inverted: your left hand appears as a right hand. That is why AMBULANCE is written reversed on the vehicle.",
+        "Smooth surfaces give regular reflection (clear images); rough surfaces scatter light in many directions, called diffused reflection."
+      ],
+      "memory_trick": "In equals out, from the normal: whatever angle light comes in at, it leaves at the same angle.",
+      "practice_question": "A ray of light hits a mirror with an angle of incidence of 35°. At what angle does it reflect?",
+      "practice_answer": "By the law of reflection, the angle of reflection is also 35° from the normal.",
+      "key_terms": [
+        {"term": "reflection", "hindi": "परावर्तन", "telugu": "పరావర్తనం"},
+        {"term": "mirror", "hindi": "दर्पण", "telugu": "అద్దం"},
+        {"term": "ray of light", "hindi": "प्रकाश किरण", "telugu": "కాంతి కిరణం"},
+        {"term": "image", "hindi": "प्रतिबिंब", "telugu": "ప్రతిబింబం"}
+      ]
+    },
+    {
+      "id": "sound-waves",
+      "subject": "physics",
+      "title": "Sound Waves",
+      "keywords": ["sound", "sound waves", "vibration", "echo", "pitch loudness", "frequency of sound"],
+      "patterns": ["how does sound travel", "what is sound", "echo"],
+      "short_answer": "Sound is produced by vibrations and travels as a wave through a medium like air. It cannot travel through a vacuum. Its pitch depends on frequency and its loudness on amplitude.",
+      "steps": [
+        "Every sound starts with something vibrating: a guitar string, your vocal cords, a drum skin.",
+        "The vibrations push and pull the air in layers of compressions and rarefactions, and this wave travels outwards.",
+        "Sound needs a medium. It travels fastest in solids, slower in liquids, slower still in air (about 343 m/s), and not at all in a vacuum, which is why space is silent.",
+        "Frequency (vibrations per second, in hertz) decides pitch: high frequency sounds shrill, low frequency sounds deep.",
+        "Amplitude (size of the vibration) decides loudness, measured in decibels.",
+        "An echo is reflected sound. If the echo returns after 0.1 seconds or more, your ear hears it separately. Sound × time gives distance, which is how SONAR measures depth."
+      ],
+      "memory_trick": "No air, no sound: sound is a traveller that must always ride on a medium.",
+      "practice_question": "Why can we not hear an explosion on the Moon?",
+      "practice_answer": "The Moon has no atmosphere, so there is no medium for the sound waves to travel through. The explosion would be silent to a watcher standing nearby (without radio).",
+      "key_terms": [
+        {"term": "sound", "hindi": "ध्वनि", "telugu": "ధ్వని"},
+        {"term": "vibration", "hindi": "कंपन", "telugu": "కంపనం"},
+        {"term": "frequency", "hindi": "आवृत्ति", "telugu": "పౌనఃపున్యం"},
+        {"term": "echo", "hindi": "प्रतिध्वनि", "telugu": "ప్రతిధ్వని"}
+      ]
+    },
+    {
+      "id": "acids-and-bases",
+      "subject": "chemistry",
+      "title": "Acids and Bases",
+      "keywords": ["acid", "base", "alkali", "ph scale", "litmus", "neutralisation", "sour taste"],
+      "patterns": ["acids and bases", "difference between acid and base", "ph scale"],
+      "short_answer": "Acids taste sour, turn blue litmus red, and have pH below 7. Bases feel soapy, turn red litmus blue, and have pH above 7. An acid and a base cancel each other in neutralisation, forming a salt and water.",
+      "steps": [
+        "Acids: sour in taste (like lemon juice and vinegar), pH less than 7, turn blue litmus paper red.",
+        "Bases: bitter in taste and soapy to touch (like soap and baking soda solution), pH more than 7, turn red litmus paper blue.",
+        "Bases that dissolve in water are called alkalis.",
+        "The pH scale runs from 0 to 14. Exactly 7 is neutral, like pure water. Lower means more acidic, higher means more basic.",
+        "Neutralisation: acid + base → salt + water. This is why antacid (a base) calms acidity in the stomach.",
+        "Everyday examples: citric acid in lemons, acetic acid in vinegar, hydrochloric acid in the stomach; calcium hydroxide in whitewash, magnesium hydroxide in antacids.",
+        "Safety: never taste laboratory chemicals. The taste rules apply only to known food items."
+      ],
+      "memory_trick": "Acid makes blue blush red: acids turn blue litmus red, and bases do the reverse.",
+      "practice_question": "A solution turns red litmus blue and has pH 10. Is it an acid or a base?",
+      "practice_answer": "It is a base: bases turn red litmus blue and have pH above 7.",
+      "key_terms": [
+        {"term": "acid", "hindi": "अम्ल", "telugu": "ఆమ్లం"},
+        {"term": "base", "hindi": "क्षार", "telugu": "క్షారం"},
+        {"term": "indicator", "hindi": "सूचक", "telugu": "సూచిక"},
+        {"term": "neutralisation", "hindi": "उदासीनीकरण", "telugu": "తటస్థీకరణ"}
+      ]
+    },
+    {
+      "id": "balancing-chemical-equations",
+      "subject": "chemistry",
+      "title": "Balancing Chemical Equations",
+      "keywords": ["balance equation", "chemical equation", "balancing", "reactants products", "law of conservation of mass"],
+      "patterns": ["how to balance a chemical equation", "balance the equation", "chemical equations"],
+      "short_answer": "Balancing an equation means making the number of atoms of every element equal on both sides, because atoms are never created or destroyed in a reaction. You change only the big numbers (coefficients) in front of formulas, never the small subscripts.",
+      "steps": [
+        "Write the skeleton equation with the correct formulas, e.g., H₂ + O₂ → H₂O.",
+        "Count atoms of each element on both sides. Here: H is 2 and 2, but O is 2 on the left and 1 on the right.",
+        "Adjust coefficients (the numbers in front) to even the counts: 2H₂ + O₂ → 2H₂O now gives H = 4 on both sides and O = 2 on both sides.",
+        "Never change subscripts inside a formula: H₂O is water, H₂O₂ is a different substance (hydrogen peroxide).",
+        "Start with the element that appears in the fewest formulas, and leave hydrogen and oxygen for later in bigger equations.",
+        "Finish by checking every element once more and reducing coefficients to the smallest whole numbers.",
+        "This works because of the law of conservation of mass: total mass of reactants equals total mass of products."
+      ],
+      "memory_trick": "Big numbers only, atoms must match: change the coefficients in front, never the little numbers inside.",
+      "practice_question": "Balance: CH₄ + O₂ → CO₂ + H₂O.",
+      "practice_answer": "CH₄ + 2O₂ → CO₂ + 2H₂O. Check: C 1=1, H 4=4, O 4=4.",
+      "key_terms": [
+        {"term": "chemical equation", "hindi": "रासायनिक समीकरण", "telugu": "రసాయన సమీకరణం"},
+        {"term": "reactant", "hindi": "अभिकारक", "telugu": "క్రియాజనకం"},
+        {"term": "product", "hindi": "उत्पाद", "telugu": "ఉత్పత్తి"},
+        {"term": "atom", "hindi": "परमाणु", "telugu": "పరమాణువు"}
+      ]
+    },
+    {
+      "id": "periodic-table-basics",
+      "subject": "chemistry",
+      "title": "Periodic Table Basics",
+      "keywords": ["periodic table", "elements", "groups periods", "atomic number", "mendeleev", "metals nonmetals"],
+      "patterns": ["periodic table", "groups and periods", "how is the periodic table arranged"],
+      "short_answer": "The periodic table arranges all elements in order of increasing atomic number. Rows are called periods and columns are called groups. Elements in the same group have similar properties.",
+      "steps": [
+        "Every element has an atomic number: the number of protons in its atoms. Hydrogen is 1, helium 2, carbon 6, oxygen 8.",
+        "Elements are laid out in increasing atomic number, left to right, row by row.",
+        "There are 7 horizontal rows, called periods. Moving across a period, properties change in a repeating (periodic) pattern.",
+        "There are 18 vertical columns, called groups. Members of a group behave similarly: group 1 metals all react vigorously with water, group 18 are unreactive noble gases.",
+        "Metals sit on the left and middle, non-metals on the right, with metalloids along the staircase line between them.",
+        "The table lets you predict properties of an element from its position, even before studying the element itself."
+      ],
+      "memory_trick": "Groups are families, periods are floors: families (columns) share habits, floors (rows) are just levels of the building.",
+      "practice_question": "Sodium is in group 1. Potassium is also in group 1. What can you predict about potassium?",
+      "practice_answer": "It will behave like sodium: a soft metal that reacts strongly with water, because elements in the same group have similar properties.",
+      "key_terms": [
+        {"term": "element", "hindi": "तत्व", "telugu": "మూలకం"},
+        {"term": "periodic table", "hindi": "आवर्त सारणी", "telugu": "ఆవర్తన పట్టిక"},
+        {"term": "atomic number", "hindi": "परमाणु क्रमांक", "telugu": "పరమాణు సంఖ్య"},
+        {"term": "metal", "hindi": "धातु", "telugu": "లోహం"}
+      ]
+    },
+    {
+      "id": "states-of-matter",
+      "subject": "chemistry",
+      "title": "States of Matter",
+      "keywords": ["states of matter", "solid liquid gas", "melting", "evaporation", "condensation", "particles of matter"],
+      "patterns": ["states of matter", "solid liquid gas difference", "change of state"],
+      "short_answer": "Matter exists mainly as solid, liquid and gas. The difference is how its particles are packed and how freely they move: tightly packed and vibrating in solids, loosely packed and flowing in liquids, far apart and fast-moving in gases.",
+      "steps": [
+        "In a solid, particles are held tightly in fixed positions and only vibrate. Solids keep their shape and volume.",
+        "In a liquid, particles are close but can slide past each other. Liquids keep their volume but take the shape of the container.",
+        "In a gas, particles are far apart and move freely in all directions. Gases fill any container completely.",
+        "Heating gives particles more energy: solid melts to liquid, liquid evaporates or boils to gas.",
+        "Cooling removes energy: gas condenses to liquid, liquid freezes to solid.",
+        "Some solids jump straight to gas, called sublimation: camphor and dry ice do this.",
+        "During a change of state, temperature stays constant until the change completes, because the energy goes into breaking particle bonds, not raising temperature."
+      ],
+      "memory_trick": "Soldiers, swimmers, birds: solids stand in fixed rows like soldiers, liquids flow like swimmers in a pool, gases fly free like birds.",
+      "practice_question": "Why does steam cause worse burns than boiling water at the same temperature?",
+      "practice_answer": "Steam carries extra stored (latent) energy from the change of state. When it condenses on skin it releases that extra energy, causing a worse burn.",
+      "key_terms": [
+        {"term": "matter", "hindi": "पदार्थ", "telugu": "పదార్థం"},
+        {"term": "melting", "hindi": "पिघलना", "telugu": "కరుగుట"},
+        {"term": "evaporation", "hindi": "वाष्पीकरण", "telugu": "బాష్పీభవనం"},
+        {"term": "gas", "hindi": "गैस", "telugu": "వాయువు"}
+      ]
+    },
+    {
+      "id": "atomic-structure",
+      "subject": "chemistry",
+      "title": "Atomic Structure",
+      "keywords": ["atom", "electron proton neutron", "nucleus", "atomic structure", "electron shells", "bohr"],
+      "patterns": ["structure of atom", "atomic structure", "electrons protons neutrons"],
+      "short_answer": "An atom has a tiny central nucleus containing protons (positive) and neutrons (neutral), with electrons (negative) moving around it in shells. The number of protons decides which element it is.",
+      "steps": [
+        "The nucleus sits at the centre and holds almost all the mass. It contains protons, each with a +1 charge, and neutrons with no charge.",
+        "Electrons, with a -1 charge and almost no mass, revolve around the nucleus in fixed energy levels called shells (K, L, M, ...).",
+        "In a neutral atom, electrons equal protons, so the charges cancel.",
+        "The K shell holds at most 2 electrons, L holds 8, M holds 18 (for school level, fill K first, then L, then M).",
+        "Atomic number = number of protons. Mass number = protons + neutrons.",
+        "Example: sodium has 11 protons, so its electrons arrange as 2, 8, 1. That single outer electron is why sodium reacts so eagerly."
+      ],
+      "memory_trick": "Protons give the identity, electrons give the behaviour: protons say which element it is, the outer electrons say how it reacts.",
+      "practice_question": "An atom has 8 protons and 8 neutrons. What are its atomic number and mass number, and which element is it?",
+      "practice_answer": "Atomic number = 8, mass number = 8 + 8 = 16. Atomic number 8 is oxygen.",
+      "key_terms": [
+        {"term": "atom", "hindi": "परमाणु", "telugu": "పరమాణువు"},
+        {"term": "electron", "hindi": "इलेक्ट्रॉन", "telugu": "ఎలక్ట్రాన్"},
+        {"term": "proton", "hindi": "प्रोटॉन", "telugu": "ప్రోటాన్"},
+        {"term": "nucleus", "hindi": "नाभिक", "telugu": "కేంద్రకం"}
+      ]
+    },
+    {
+      "id": "separation-of-mixtures",
+      "subject": "chemistry",
+      "title": "Separation of Mixtures",
+      "keywords": ["separation", "mixture", "filtration", "distillation", "evaporation separate", "chromatography"],
+      "patterns": ["separation of mixtures", "how to separate", "filtration distillation"],
+      "short_answer": "Mixtures are separated using the physical property in which their parts differ: size (filtration, sieving), boiling point (distillation), solubility (evaporation, crystallisation), or density (separating funnel, winnowing).",
+      "steps": [
+        "First ask: what property differs between the parts? The method follows from the difference.",
+        "Insoluble solid from a liquid: filtration. Sand stays on the filter paper, water passes through.",
+        "Dissolved solid from a liquid: evaporation leaves the solid behind (salt from sea water). Use crystallisation when you want pure, well-formed crystals.",
+        "Two liquids with different boiling points: distillation. The lower-boiling liquid vaporises first and is condensed and collected.",
+        "Two liquids that do not mix, like oil and water: a separating funnel, using their different densities.",
+        "Coloured substances that dissolve differently: chromatography, used to separate dyes in ink.",
+        "Light solid from heavy solid: winnowing uses wind, as farmers separate husk from grain."
+      ],
+      "memory_trick": "Match the method to the difference: different size, sieve it; different boiling point, distil it; dissolved, evaporate it.",
+      "practice_question": "How would you obtain pure water from salt water?",
+      "practice_answer": "By distillation: boil the salt water, condense the steam, and collect the pure water. The salt stays behind because it does not vaporise.",
+      "key_terms": [
+        {"term": "mixture", "hindi": "मिश्रण", "telugu": "మిశ్రమం"},
+        {"term": "filtration", "hindi": "निस्यंदन", "telugu": "వడపోత"},
+        {"term": "distillation", "hindi": "आसवन", "telugu": "స్వేదనం"},
+        {"term": "solution", "hindi": "विलयन", "telugu": "ద్రావణం"}
+      ]
+    },
+    {
+      "id": "photosynthesis",
+      "subject": "biology",
+      "title": "Photosynthesis",
+      "keywords": ["photosynthesis", "plants make food", "chlorophyll", "sunlight plants", "glucose oxygen plants"],
+      "patterns": ["photosynthesis", "how do plants make food", "why are leaves green"],
+      "short_answer": "Photosynthesis is how green plants make their own food. Using sunlight, water, and carbon dioxide, a plant produces glucose (its food) and releases oxygen: 6CO₂ + 6H₂O + sunlight → C₆H₁₂O₆ + 6O₂.",
+      "steps": [
+        "The green pigment chlorophyll, inside leaf cells, captures energy from sunlight. Chlorophyll is also why leaves look green.",
+        "Roots absorb water from the soil and carry it up to the leaves.",
+        "Tiny pores in the leaf, called stomata, take in carbon dioxide from the air.",
+        "Using the sun's energy, the plant joins water and carbon dioxide to build glucose, a sugar that stores the energy.",
+        "Oxygen is left over and is released into the air through the stomata. This is the oxygen we breathe.",
+        "The plant uses glucose for growth and respiration, and stores the extra as starch.",
+        "No sunlight, no photosynthesis: that is why plants kept in the dark turn pale and weak."
+      ],
+      "memory_trick": "The leaf is a kitchen: sunlight is the stove, water and carbon dioxide are the ingredients, glucose is the cooked food, and oxygen is the steam that escapes.",
+      "practice_question": "A potted plant is kept in a dark room for a week. What will happen to its starch production, and why?",
+      "practice_answer": "Starch production stops, because photosynthesis needs sunlight. Without light the plant cannot make glucose, so it cannot store starch either; it survives on its stored food and turns pale.",
+      "key_terms": [
+        {"term": "photosynthesis", "hindi": "प्रकाश संश्लेषण", "telugu": "కిరణజన్య సంయోగ క్రియ"},
+        {"term": "chlorophyll", "hindi": "पर्णहरित", "telugu": "హరితవర్ణద్రవ్యం"},
+        {"term": "carbon dioxide", "hindi": "कार्बन डाइऑक्साइड", "telugu": "కార్బన్ డయాక్సైడ్"},
+        {"term": "glucose", "hindi": "ग्लूकोज़", "telugu": "గ్లూకోజ్"},
+        {"term": "stomata", "hindi": "रंध्र", "telugu": "పత్రరంధ్రాలు"}
+      ]
+    },
+    {
+      "id": "water-cycle",
+      "subject": "biology",
+      "title": "The Water Cycle",
+      "keywords": ["water cycle", "evaporation condensation rain", "precipitation", "how rain forms", "water vapour clouds"],
+      "patterns": ["water cycle", "how does rain form", "explain the water cycle"],
+      "short_answer": "The water cycle is nature's endless recycling of water: the sun evaporates water from seas and lakes, it condenses into clouds, falls as rain or snow, collects in rivers and groundwater, and flows back to the sea.",
+      "steps": [
+        "Evaporation: the sun heats water in oceans, lakes and rivers, turning it into invisible water vapour that rises.",
+        "Transpiration adds more vapour: plants release water vapour from their leaves.",
+        "Condensation: high up, the air is cold, so the vapour turns back into tiny droplets that gather as clouds.",
+        "Precipitation: when droplets grow heavy, they fall as rain, snow or hail.",
+        "Collection: rainwater fills rivers, lakes and soaks into the ground as groundwater.",
+        "The rivers carry the water back to the sea, and the cycle starts again. The same water has been cycling for billions of years."
+      ],
+      "memory_trick": "Up, together, down, back: water goes up by evaporation, comes together by condensation, comes down by precipitation, and flows back by collection.",
+      "practice_question": "On a cold morning, tiny water drops appear on the grass even though it did not rain. Which step of the water cycle explains this?",
+      "practice_answer": "Condensation. Water vapour in the air touched the cold grass and turned back into liquid drops, called dew.",
+      "key_terms": [
+        {"term": "water cycle", "hindi": "जल चक्र", "telugu": "జల చక్రం"},
+        {"term": "condensation", "hindi": "संघनन", "telugu": "సాంద్రీకరణ"},
+        {"term": "precipitation", "hindi": "वर्षण", "telugu": "అవపాతం"},
+        {"term": "groundwater", "hindi": "भूजल", "telugu": "భూగర్భ జలం"}
+      ]
+    },
+    {
+      "id": "cell-structure",
+      "subject": "biology",
+      "title": "Cell Structure",
+      "keywords": ["cell", "cell structure", "nucleus cell", "mitochondria", "cell membrane", "organelles", "unit of life"],
+      "patterns": ["cell structure", "parts of a cell", "functions of cell organelles"],
+      "short_answer": "The cell is the smallest unit of life. Its main parts are the cell membrane (controls entry and exit), the cytoplasm (jelly where activities happen), the nucleus (controls the cell), and mitochondria (release energy). Plant cells additionally have a cell wall and chloroplasts.",
+      "steps": [
+        "Cell membrane: a thin skin around the cell. It is selectively permeable, letting useful substances in and waste out.",
+        "Cytoplasm: the jelly-like fluid inside, where most chemical activities of the cell take place.",
+        "Nucleus: the control centre. It holds DNA, the instructions for everything the cell does, and controls growth and reproduction.",
+        "Mitochondria: the powerhouse. They release energy from food during respiration.",
+        "Ribosomes build proteins; vacuoles store substances. Plant cells have one large central vacuole.",
+        "Plant cells also have a rigid cell wall for support and chloroplasts for photosynthesis. Animal cells have neither.",
+        "Cells are microscopic: most can only be seen with a microscope, which is how Robert Hooke first saw them in cork in 1665."
+      ],
+      "memory_trick": "Run the cell like a city: membrane is the gate, nucleus is the mayor's office, mitochondria are the power stations, cytoplasm is the city ground where everything happens.",
+      "practice_question": "A muscle cell needs far more energy than a skin cell. Which organelle would you expect it to have in much larger numbers?",
+      "practice_answer": "Mitochondria, because they release energy, and an active muscle cell needs a lot of it.",
+      "key_terms": [
+        {"term": "cell", "hindi": "कोशिका", "telugu": "కణం"},
+        {"term": "nucleus", "hindi": "केंद्रक", "telugu": "కణకేంద్రకం"},
+        {"term": "mitochondria", "hindi": "सूत्रकणिका", "telugu": "మైటోకాండ్రియా"},
+        {"term": "membrane", "hindi": "झिल्ली", "telugu": "త్వచం"}
+      ]
+    },
+    {
+      "id": "human-heart",
+      "subject": "biology",
+      "title": "The Human Heart",
+      "keywords": ["heart", "human heart", "chambers of heart", "blood circulation", "atrium ventricle", "heartbeat"],
+      "patterns": ["human heart", "how does the heart work", "chambers of the heart"],
+      "short_answer": "The heart is a muscular pump with four chambers: two atria on top that receive blood, and two ventricles below that push it out. The right side handles oxygen-poor blood to the lungs; the left side pumps oxygen-rich blood to the whole body.",
+      "steps": [
+        "Oxygen-poor blood from the body enters the right atrium through the vena cava.",
+        "It passes into the right ventricle, which pumps it to the lungs through the pulmonary artery to pick up oxygen.",
+        "Oxygen-rich blood returns from the lungs into the left atrium through the pulmonary veins.",
+        "It moves into the left ventricle, the strongest chamber, which pumps it to the entire body through the aorta.",
+        "Valves between the chambers act like one-way doors, stopping blood from flowing backwards.",
+        "A wall called the septum separates the right and left sides, so oxygen-rich and oxygen-poor blood never mix.",
+        "This double circulation is efficient: blood passes through the heart twice in one full round of the body."
+      ],
+      "memory_trick": "Right is returning, left is launching: the right side receives used blood and sends it to the lungs; the left side launches fresh blood to the body.",
+      "practice_question": "Why is the wall of the left ventricle much thicker than the wall of the right ventricle?",
+      "practice_answer": "The left ventricle must pump blood to the whole body, a much longer route needing more pressure, while the right ventricle only pumps to the nearby lungs. So the left ventricle has thicker, stronger muscles.",
+      "key_terms": [
+        {"term": "heart", "hindi": "हृदय", "telugu": "గుండె"},
+        {"term": "atrium", "hindi": "अलिंद", "telugu": "కర్ణిక"},
+        {"term": "ventricle", "hindi": "निलय", "telugu": "జఠరిక"},
+        {"term": "artery", "hindi": "धमनी", "telugu": "ధమని"},
+        {"term": "vein", "hindi": "शिरा", "telugu": "సిర"}
+      ]
+    },
+    {
+      "id": "evolution",
+      "subject": "biology",
+      "title": "Evolution and Natural Selection",
+      "keywords": ["evolution", "natural selection", "darwin", "survival of the fittest", "species change", "adaptation"],
+      "patterns": ["what is evolution", "natural selection", "darwin theory"],
+      "short_answer": "Evolution is the gradual change of species over many generations. In natural selection, individuals with traits that suit their environment survive and reproduce more, so those traits become common in the species over time.",
+      "steps": [
+        "Within any species, individuals differ slightly: some are faster, some better camouflaged, some stronger. This is variation, and much of it is inherited.",
+        "More offspring are born than can survive, so there is competition for food, safety and mates.",
+        "Individuals whose traits fit the environment best are more likely to survive and reproduce. This is natural selection.",
+        "They pass their useful traits to their offspring.",
+        "Over thousands of generations, the useful traits spread through the whole population and the species gradually changes: that change is evolution.",
+        "Fossils show this history in layers of rock, and similar body structures in different animals (like the arm of a human and the wing of a bat) point to common ancestors.",
+        "Famous example: during the industrial revolution, dark-coloured moths survived better on soot-darkened trees, so the moth population became mostly dark within decades."
+      ],
+      "memory_trick": "Fit does not mean strongest, it means fitting: the survivors are the ones whose traits fit the place they live in.",
+      "practice_question": "A desert plant species has some plants with deep roots and some with shallow roots. After many years of drought, which type will dominate, and why?",
+      "practice_answer": "The deep-rooted plants. In drought they reach water that shallow roots cannot, so they survive and reproduce more, passing deep roots to their offspring until the trait dominates.",
+      "key_terms": [
+        {"term": "evolution", "hindi": "विकास", "telugu": "పరిణామం"},
+        {"term": "natural selection", "hindi": "प्राकृतिक चयन", "telugu": "సహజ ఎంపిక"},
+        {"term": "species", "hindi": "प्रजाति", "telugu": "జాతి"},
+        {"term": "fossil", "hindi": "जीवाश्म", "telugu": "శిలాజం"}
+      ]
+    },
+    {
+      "id": "respiration",
+      "subject": "biology",
+      "title": "Respiration",
+      "keywords": ["respiration", "breathing", "aerobic anaerobic", "energy from food", "lungs oxygen", "cellular respiration"],
+      "patterns": ["respiration", "difference between breathing and respiration", "aerobic and anaerobic"],
+      "short_answer": "Respiration is how cells release energy from glucose. With oxygen (aerobic) it gives carbon dioxide, water and lots of energy. Without oxygen (anaerobic) it gives much less energy and produces lactic acid in muscles, or alcohol and carbon dioxide in yeast.",
+      "steps": [
+        "Breathing and respiration are different: breathing is just moving air in and out of the lungs; respiration is the chemical release of energy inside cells.",
+        "Aerobic respiration: glucose + oxygen → carbon dioxide + water + energy. It happens mainly in the mitochondria.",
+        "This is the normal, efficient route and produces the most energy from each glucose molecule.",
+        "Anaerobic respiration happens when oxygen runs short, for example in sprinting muscles: glucose → lactic acid + a little energy.",
+        "Lactic acid building up causes muscle cramps and fatigue; the body clears it later when oxygen is available again, which is why you keep breathing hard after a race.",
+        "In yeast, anaerobic respiration (fermentation) produces alcohol and carbon dioxide, used in brewing and in making bread rise."
+      ],
+      "memory_trick": "With oxygen, full pay; without oxygen, part pay: aerobic respiration pays out all the energy in glucose, anaerobic pays only a small part.",
+      "practice_question": "Why do athletes sometimes get muscle cramps during a sudden sprint?",
+      "practice_answer": "During a sprint the muscles need energy faster than oxygen can be supplied, so they switch partly to anaerobic respiration. The lactic acid produced builds up and causes cramps.",
+      "key_terms": [
+        {"term": "respiration", "hindi": "श्वसन", "telugu": "శ్వాసక్రియ"},
+        {"term": "breathing", "hindi": "श्वास लेना", "telugu": "ఊపిరి పీల్చుట"},
+        {"term": "oxygen", "hindi": "ऑक्सीजन", "telugu": "ఆక్సిజన్"},
+        {"term": "energy", "hindi": "ऊर्जा", "telugu": "శక్తి"}
+      ]
+    },
+    {
+      "id": "digestive-system",
+      "subject": "biology",
+      "title": "The Human Digestive System",
+      "keywords": ["digestion", "digestive system", "stomach intestine", "enzymes food", "absorption of food"],
+      "patterns": ["digestive system", "how is food digested", "process of digestion"],
+      "short_answer": "Digestion breaks food into tiny soluble pieces the blood can absorb. It starts in the mouth, continues in the stomach and finishes in the small intestine, where nutrients pass into the blood. The large intestine absorbs water, and waste leaves as faeces.",
+      "steps": [
+        "Mouth: teeth cut and grind the food (mechanical digestion) while saliva starts breaking starch into sugar.",
+        "Food pipe (oesophagus): pushes the food down to the stomach by wave-like movements called peristalsis.",
+        "Stomach: churns the food with acid and the enzyme pepsin, which starts digesting proteins. The acid also kills many germs.",
+        "Small intestine: juices from the liver (bile, which breaks fat into small droplets), the pancreas and the intestine itself complete the digestion of carbohydrates, proteins and fats.",
+        "Absorption: the inner wall of the small intestine is covered with millions of tiny finger-like villi that pass the digested nutrients into the blood.",
+        "Large intestine: absorbs water and salts from what is left. The remaining waste is stored and removed through the anus.",
+        "The whole journey takes roughly a day, and each organ adds exactly the juices needed for its stage."
+      ],
+      "memory_trick": "Mouth chews, stomach churns, small intestine finishes and absorbs: the three big Ms and S, mouth, stomach, small intestine.",
+      "practice_question": "Why is the small intestine so long and full of tiny folds (villi)?",
+      "practice_answer": "Absorption needs surface area. The length and the millions of villi create a huge inner surface, so nutrients pass into the blood quickly and completely.",
+      "key_terms": [
+        {"term": "digestion", "hindi": "पाचन", "telugu": "జీర్ణం"},
+        {"term": "enzyme", "hindi": "एंजाइम", "telugu": "ఎంజైమ్"},
+        {"term": "stomach", "hindi": "आमाशय", "telugu": "జీర్ణాశయం"},
+        {"term": "intestine", "hindi": "आंत", "telugu": "ప్రేగు"}
+      ]
+    },
+    {
+      "id": "food-chain",
+      "subject": "biology",
+      "title": "Food Chains and Food Webs",
+      "keywords": ["food chain", "food web", "producer consumer", "predator prey", "ecosystem energy flow", "decomposer"],
+      "patterns": ["food chain", "food web", "producers and consumers"],
+      "short_answer": "A food chain shows who eats whom: plants (producers) make food, herbivores (primary consumers) eat plants, carnivores eat herbivores, and decomposers break down the dead. Energy flows along the chain and most of it is lost at each step.",
+      "steps": [
+        "Producers: green plants make their own food by photosynthesis. Every chain starts here, because all food energy originally comes from sunlight.",
+        "Primary consumers: herbivores like deer, rabbits and grasshoppers eat the producers.",
+        "Secondary consumers: smaller carnivores, like frogs and small birds, eat the herbivores.",
+        "Tertiary consumers: top predators like eagles and tigers eat other consumers and usually have no natural hunters.",
+        "Decomposers: bacteria and fungi break down dead plants and animals, returning nutrients to the soil for producers to use again.",
+        "Only about 10% of the energy passes to the next level; the rest is used for life processes and lost as heat. That is why top predators are always few in number.",
+        "Real ecosystems link many chains into a food web, so removing one species can disturb the whole web."
+      ],
+      "memory_trick": "Plants cook, animals eat, fungi clean: producers make it, consumers take it, decomposers return it.",
+      "practice_question": "In the chain grass → grasshopper → frog → snake → eagle, why can there never be as many eagles as grasshoppers?",
+      "practice_answer": "Energy shrinks at every step (only about 10% passes on). By the eagle's level, very little of the grass's original energy remains, so it can support only a few eagles.",
+      "key_terms": [
+        {"term": "food chain", "hindi": "खाद्य श्रृंखला", "telugu": "ఆహార గొలుసు"},
+        {"term": "producer", "hindi": "उत्पादक", "telugu": "ఉత్పత్తిదారు"},
+        {"term": "consumer", "hindi": "उपभोक्ता", "telugu": "వినియోగదారు"},
+        {"term": "ecosystem", "hindi": "पारिस्थितिकी तंत्र", "telugu": "పర్యావరణ వ్యవస్థ"}
+      ]
+    },
+    {
+      "id": "climate-and-weather",
+      "subject": "biology",
+      "title": "Climate and Weather",
+      "keywords": ["climate", "weather difference", "climate change", "global warming", "greenhouse effect", "seasons"],
+      "patterns": ["difference between weather and climate", "climate change", "greenhouse effect"],
+      "short_answer": "Weather is the day-to-day condition of the atmosphere (rain, heat, wind today). Climate is the average weather pattern of a place over many years. Climate change is the long-term shift of these patterns, driven today mainly by greenhouse gases from human activity.",
+      "steps": [
+        "Weather changes in hours or days: a rainy afternoon, a hot week, a sudden storm.",
+        "Climate is measured over 30 years or more: Rajasthan has a hot, dry climate even on the one day it rains.",
+        "The greenhouse effect is natural and necessary: gases like carbon dioxide and methane trap some of the sun's heat, keeping Earth warm enough for life.",
+        "The problem is the extra effect: burning coal, oil and gas adds far more carbon dioxide, and cutting forests removes the trees that absorb it.",
+        "Extra trapped heat raises average temperatures, melts ice, raises sea levels, and makes weather more extreme: heavier floods in some places, longer droughts in others.",
+        "Adaptation by living things takes time: animals and plants suited to one climate struggle when it shifts faster than they can adjust or migrate."
+      ],
+      "memory_trick": "Weather is today's mood, climate is the personality: one rainy day does not change a desert's climate.",
+      "practice_question": "A city has its coldest winter in 20 years. Does this disprove global warming?",
+      "practice_answer": "No. Global warming describes the long-term climate trend of rising average temperatures. A single cold winter is weather, a short-term event, and extreme cold snaps can still occur within a warming climate.",
+      "key_terms": [
+        {"term": "climate", "hindi": "जलवायु", "telugu": "వాతావరణ స్థితి"},
+        {"term": "weather", "hindi": "मौसम", "telugu": "వాతావరణం"},
+        {"term": "greenhouse effect", "hindi": "हरितगृह प्रभाव", "telugu": "హరితగృహ ప్రభావం"},
+        {"term": "temperature", "hindi": "तापमान", "telugu": "ఉష్ణోగ్రత"}
+      ]
+    }
+  ]
+}
